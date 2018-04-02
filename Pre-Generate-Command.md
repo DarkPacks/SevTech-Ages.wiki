@@ -1,0 +1,1 @@
+`/forge gen ~ ~ ~ <number of chunks> <dimension> <how many per tick to generate>`
